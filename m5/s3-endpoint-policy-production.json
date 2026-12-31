@@ -1,0 +1,37 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "GlobomanticsBucketsOnly",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject",
+        "s3:ListBucket"
+      ],
+      "Resource": [
+        "arn:aws:s3:::globomantics-*",
+        "arn:aws:s3:::globomantics-*/*"
+      ]
+    },
+    {
+      "Sid": "AwsOwnedBucketsTheWorkersNeed",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": [
+        "s3:GetObject",
+        "s3:ListBucket"
+      ],
+      "Resource": [
+        "arn:aws:s3:::al2023-repos-us-east-1-de612dc2",
+        "arn:aws:s3:::al2023-repos-us-east-1-de612dc2/*",
+        "arn:aws:s3:::amazon-ssm-us-east-1/*",
+        "arn:aws:s3:::aws-ssm-us-east-1/*",
+        "arn:aws:s3:::us-east-1-birdwatcher-prod/*",
+        "arn:aws:s3:::patch-baseline-snapshot-us-east-1/*",
+        "arn:aws:s3:::prod-us-east-1-starport-layer-bucket/*"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Ticket 10000. Hi team, since Tuesday search returns stale results in Contract Search. It affects about 240 people on our side. We tried logging out and back in and clearing the browser cache. The error we see is "Request failed (code 524)". This is blocking our month-end close, so please look soon. Thanks.

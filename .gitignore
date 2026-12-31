@@ -1,0 +1,6 @@
+demo.env
+demo.env.deleted
+~$*
+.DS_Store
+__pycache__/
+*.pyc
